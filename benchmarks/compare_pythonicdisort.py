@@ -137,8 +137,8 @@ def pythonicdisort_call(radiance):
     return PythonicDISORT.pydisort(
         tau_arr,
         omega_arr,
-        NSTR,
-        legendre,
+        NQuad=NSTR,
+        Leg_coeffs_all=legendre,
         mu0=UMU0,
         I0=FBEAM,
         phi0=PHI0,
